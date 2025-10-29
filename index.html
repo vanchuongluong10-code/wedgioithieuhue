@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khám Phá Huế</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fafafa;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+      color: white;
+      text-align: center;
+      padding: 30px 10px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    .search-box {
+      margin: 20px auto;
+      text-align: center;
+    }
+    .search-box input {
+      width: 70%;
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 25px;
+      border: 1px solid #ccc;
+      outline: none;
+    }
+    .suggestions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 15px;
+    }
+    .suggestions a {
+      background: #2575fc;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 20px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .suggestions a:hover {
+      background: #6a11cb;
+    }
+    .section {
+      text-align: center;
+      margin: 40px auto;
+      max-width: 1000px;
+    }
+    .section h2 {
+      margin-bottom: 20px;
+      color: #444;
+    }
+    .icons {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 20px;
+    }
+    .icon-item {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .icon-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    .icon-item img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+    .icon-item p {
+      margin-top: 10px;
+      font-weight: 600;
+    }
+    footer {
+      background: #f0f0f0;
+      text-align: center;
+      padding: 15px;
+      color: #666;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Khám Phá Huế</h1>
+  </header>
+
+  <div class="search-box">
+    <input type="text" placeholder="Tìm kiếm...">
+    <div class="suggestions">
+      <a href="dulich.html">Du lịch</a>
+      <a href="vanhoa.html">Văn hoá</a>
+      <a href="nghethuat.html">Nghệ thuật</a>
+      <a href="amthuc.html">Ẩm thực</a>
+      <a href="khampha.html">Khám phá ngay</a>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Danh mục nổi bật</h2>
+    <div class="icons">
+      <a href="codo.html" class="icon-item">
+        <img src="images/codo.jpg" alt="Cố đô Huế">
+        <p>Cố đô Huế</p>
+      </a>
+      <a href="lehoi.html" class="icon-item">
+        <img src="images/lehoi.jpg" alt="lễ hội fistival Huế">
+        <p>lễ hội fistival Huế</p>
+      </a>
+      <a href="chua.html" class="icon-item">
+        <img src="images/chua.jpg" alt="chùa thiên mụ">
+        <p>chùa thiên mụ</p>
+      </a>
+      <a href="songhuong.html" class="icon-item">
+        <img src="images/songhuong.jpg" alt="Sông Hương - Núi Ngự">
+        <p>Sông Hương – Núi Ngự</p>
+      </a>
+      <a href="nhanhac.html" class="icon-item">
+        <img src="images/nhanhac.jpg" alt="Nhã nhạc cung đình">
+        <p>Nhã nhạc cung đình</p>
+      </a>
+      <a href="bunbo.html" class="icon-item">
+        <img src="images/bunbo
+.jpg" alt="Bún bò Huế">
+        <p>Bún bò Huế</p>
+      </a>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Khám Phá Huế | Thiết kế bởi Lường Văn Chương AND Chat GPT
+  </footer>
+</body>
+</html>
